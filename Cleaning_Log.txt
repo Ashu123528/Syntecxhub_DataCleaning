@@ -1,0 +1,13 @@
+Dataset loaded
+Column names standardized
+BF column cleaned
+SR column cleaned
+HS column cleaned
+Mat column cleaned
+Span split into Rookie_Year and Final_Year
+Player and Country separated
+Removed 3 duplicate rows
+Removed unwanted player Hon.FS Jackson
+Career length column created
+Final missing values handled
+Cleaned dataset saved
